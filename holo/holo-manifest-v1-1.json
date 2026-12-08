@@ -1,0 +1,21 @@
+{
+ "artifacts": [
+  ".gitattributes",
+  "Dockerfile",
+  "README.md",
+  "SPACE_SOURCE_BINDING.json",
+  "assets",
+  "assets/szl-card",
+  "assets/szl-card/mesh-receipts.svg",
+  "assets/szl-card/org-context.svg",
+  "default.conf",
+  "index.html"
+ ],
+ "generated_utc": "2026-11-26T23:32:41Z",
+ "head": "485ae4ba772497afbe2b9a2a39c21ea06386a4fd",
+ "kind": "space",
+ "renderer": "device stdlib fibonacci-axon v11",
+ "repo": "SZLHOLDINGS/governed-receipt-verifier",
+ "schema": "szl-holo-card/v1.1-ds-sp",
+ "sig_namespace": "file"
+}

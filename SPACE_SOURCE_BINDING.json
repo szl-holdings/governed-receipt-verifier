@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "space": "SZLHOLDINGS/governed-receipt-verifier",
+  "runtime_snapshot_revision": "44ee94b034ed2aa0796fb00f9f7eeb6b7e22e7d4",
+  "canonical_source": {
+    "repository": "https://github.com/szl-holdings/governed-receipt-spec",
+    "revision": "09a30a2bc547cad0bcbeb1017e250438badd9727",
+    "subdirectory": "space/governed-receipt-verifier",
+    "observed_default_branch_revision": "4da114ac9632c8f9257cb7a3acc24d4fe9bb60a9",
+    "relationship": "deployed_snapshot_trails_current_source"
+  },
+  "runtime_files": [
+    {
+      "path": "index.html",
+      "source_path": "space/governed-receipt-verifier/index.html",
+      "source_git_blob": "11a599fe00620da4eb678ed4dc71ba8a8711f0c1",
+      "sha256": "cd4c2639349905bb99c0a62d113f9e0bb8d89ea5160490d30326109031d36716",
+      "bytes": 1858
+    }
+  ],
+  "claims": {
+    "browser_receipt_verification": "BLOCKED",
+    "page_role": "informational_only",
+    "later_source_changes_deployed": false
+  }
+}
