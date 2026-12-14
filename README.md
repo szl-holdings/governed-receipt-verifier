@@ -2,10 +2,22 @@
 
 Operational GitHub-side source mirror of the Hugging Face Space [SZLHOLDINGS/governed-receipt-verifier](https://huggingface.co/spaces/SZLHOLDINGS/governed-receipt-verifier), wired by the estate wiring lap on 2026-12-08. This repo carries the Space frontend, backend and Dockerfile so the app builds and runs from GitHub, aligned with the live Space.
 
+## Scope and data boundary
+
+The repository mirrors an informational Space that does not accept a receipt or return a verification verdict. Non-clinical status and any restrictions on patient data, PHI, or clinical records are UNKNOWN.
+
 ## Run it
 
 - ```bash
 docker build -t governed-receipt-verifier . && docker run -p 7860:7860 governed-receipt-verifier
+## What this is NOT
+
+- Browser receipt verification is BLOCKED.
+- The Space does not accept a receipt or return a verification verdict.
+- The former browser prototype was not qualified against the current receipt verifier and could report PASS without validating claimed hashes or cryptographic signatures.
+- A successful integrity check alone does not authenticate the signer or authorize a governed action.
+- The deployed source binding does not claim that later source changes are deployed; the Space trails the observed source default-branch head.
+
 ```
 - Live instance: https://huggingface.co/spaces/SZLHOLDINGS/governed-receipt-verifier
 
