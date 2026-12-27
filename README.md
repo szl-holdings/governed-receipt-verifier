@@ -99,7 +99,7 @@ machine-readable record. Browser receipt verification remains **BLOCKED**.
 
 A receipt-bearing dataset of the [SZL Holdings](https://huggingface.co/SZLHOLDINGS) estate: every artifact family carries its dated audit and source links.
 
-- **Repo:** [SZLHOLDINGS/governed-receipt-verifier](https://huggingface.co/SZLHOLDINGS/governed-receipt-verifier)
+- **Repo:** [SZLHOLDINGS/governed-receipt-verifier](https://huggingface.co/spaces/SZLHOLDINGS/governed-receipt-verifier)
 - **Canonical source:** https://github.com/szl-holdings (org)
 
 <p><img src="assets/szl-card/mesh-receipts.svg" alt="Receipt families" width="720" /></p>
